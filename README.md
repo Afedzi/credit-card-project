@@ -1,5 +1,22 @@
+Title: Credit card repayment.
+
+Description: The project seeks to predict if a credit card holder will default payment or not in the future.
+
+Goal: This is purposelly for teaching and mentoring. Over the past few years, I teach entry level staff who join our team machine learning process. I also happen to mentor not only some team members but people outside the work place. Some of whom a undergraduate student studying computer science, mathematics, statistics, economics, finance, etc who want to move machine learning and artificial intellegince after schoo. Mostly, I discard the files I use to teach or explain, and a create new ones when I am taking another person. So I intend to build a simple machine learning project which start from notebooks and ends with dockerization of the entire project. This will help me keep project files and use them in teaching of my mentees.
+
+Steps: The project phases are as follows;
+1. Creating of project enviroment using uv
+2. Importing of csv data in jupyter notebook
+3. Exploring of data and cleaning
+4. Data preprocessing using the old approach then use the columntransformer approach.
+5. Experiment of models and evaluation using the old approach and later employ mlflow in experiment tracking
+6. Create prediction endpoint using Fastapi and validate data using pydantic that users will key-in using to make prediction.
+7. Containerize the whole process using docker and push it to my dockerhub account.
 
 
+
+
+## Data Dictionary
 
 ### Exploring the variables:
 
